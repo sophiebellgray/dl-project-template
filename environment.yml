@@ -1,14 +1,25 @@
-name: ml-base
+name: dl-base
 channels:
+  - pytorch
   - conda-forge
 dependencies:
   - python=3.11
   - pip
   - numpy
   - pandas
-  - scikit-learn
   - matplotlib
+  - scikit-learn
   - jupyter
   - ipykernel
+
+  # PyTorch (Apple Silicon compatible)
+  - pytorch
+  - torchvision
+  - torchaudio
+
+  # Utilities
+  - tqdm
+  - pyyaml
+
   - pip:
       - ruff
